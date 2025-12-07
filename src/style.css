@@ -9,26 +9,26 @@
   --color-bg-primary: #0a0a0f;
   --color-bg-secondary: #12121a;
   --color-bg-tertiary: #1a1a24;
-  
+
   /* Accent Colors - Blue/Cyan */
   --color-accent-primary: #00d4ff;
   --color-accent-secondary: #0099ff;
   --color-accent-tertiary: #6366f1;
-  
+
   /* Gradient */
   --gradient-primary: linear-gradient(135deg, var(--color-accent-primary) 0%, var(--color-accent-secondary) 50%, var(--color-accent-tertiary) 100%);
   --gradient-glow: linear-gradient(135deg, rgba(0, 212, 255, 0.4) 0%, rgba(0, 153, 255, 0.4) 100%);
-  
+
   /* Text Colors */
   --color-text-primary: #ffffff;
   --color-text-secondary: rgba(255, 255, 255, 0.7);
   --color-text-tertiary: rgba(255, 255, 255, 0.5);
-  
+
   /* Glass Effect */
   --glass-bg: rgba(255, 255, 255, 0.05);
   --glass-border: rgba(255, 255, 255, 0.1);
   --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
-  
+
   /* Spacing */
   --space-xs: 0.5rem;
   --space-sm: 1rem;
@@ -36,7 +36,7 @@
   --space-lg: 2rem;
   --space-xl: 3rem;
   --space-2xl: 5rem;
-  
+
   /* Typography */
   --font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-size-xs: 0.75rem;
@@ -48,19 +48,19 @@
   --font-size-3xl: 2rem;
   --font-size-4xl: 2.5rem;
   --font-size-5xl: 3.5rem;
-  
+
   /* Border Radius */
   --radius-sm: 0.5rem;
   --radius-md: 0.75rem;
   --radius-lg: 1rem;
   --radius-xl: 1.5rem;
   --radius-full: 9999px;
-  
+
   /* Transitions */
   --transition-fast: 150ms ease;
   --transition-base: 250ms ease;
   --transition-slow: 400ms ease;
-  
+
   /* Z-index */
   --z-dropdown: 100;
   --z-header: 200;
@@ -68,7 +68,9 @@
 }
 
 /* ===== Reset & Base ===== */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -109,7 +111,8 @@ button {
   background: none;
 }
 
-ul, ol {
+ul,
+ol {
   list-style: none;
 }
 
@@ -280,6 +283,13 @@ ul, ol {
   transform: translateY(10px);
   transition: all var(--transition-base);
   z-index: var(--z-dropdown);
+  /* More opaque background for better readability */
+  background: rgba(18, 18, 26, 0.98);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
 }
 
 .dropdown:hover .dropdown__menu {
@@ -344,7 +354,7 @@ ul, ol {
 .hero__grid {
   position: absolute;
   inset: 0;
-  background-image: 
+  background-image:
     linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
   background-size: 60px 60px;
@@ -387,10 +397,23 @@ ul, ol {
 }
 
 @keyframes float {
-  0%, 100% { transform: translate(0, 0) scale(1); }
-  25% { transform: translate(30px, -30px) scale(1.1); }
-  50% { transform: translate(-20px, 20px) scale(0.9); }
-  75% { transform: translate(20px, 30px) scale(1.05); }
+
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  25% {
+    transform: translate(30px, -30px) scale(1.1);
+  }
+
+  50% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+
+  75% {
+    transform: translate(20px, 30px) scale(1.05);
+  }
 }
 
 .hero__content {
@@ -421,8 +444,17 @@ ul, ol {
 }
 
 @keyframes pulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.5; transform: scale(1.2); }
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.5;
+    transform: scale(1.2);
+  }
 }
 
 .hero__title {
@@ -489,6 +521,7 @@ ul, ol {
     opacity: 0;
     transform: translateY(30px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -956,7 +989,7 @@ ul, ol {
   .footer__grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  
+
   .footer__brand {
     grid-column: span 2;
   }
@@ -977,27 +1010,27 @@ ul, ol {
     border-left: 1px solid var(--glass-border);
     transition: right var(--transition-slow);
   }
-  
+
   .nav__menu.active {
     right: 0;
   }
-  
+
   .nav__list {
     flex-direction: column;
     align-items: flex-start;
     width: 100%;
     gap: 0;
   }
-  
+
   .nav__item {
     width: 100%;
   }
-  
+
   .nav__link {
     width: 100%;
     padding: var(--space-sm);
   }
-  
+
   .dropdown__menu {
     position: static;
     opacity: 1;
@@ -1011,52 +1044,52 @@ ul, ol {
     box-shadow: none;
     backdrop-filter: none;
   }
-  
+
   .dropdown.active .dropdown__menu {
     display: block;
   }
-  
+
   .nav__cta {
     margin-top: var(--space-md);
     width: 100%;
   }
-  
+
   .nav__toggle {
     display: flex;
     z-index: calc(var(--z-header) + 1);
   }
-  
+
   .nav__toggle.active .nav__toggle-bar:nth-child(1) {
     transform: translateY(7px) rotate(45deg);
   }
-  
+
   .nav__toggle.active .nav__toggle-bar:nth-child(2) {
     opacity: 0;
   }
-  
+
   .nav__toggle.active .nav__toggle-bar:nth-child(3) {
     transform: translateY(-7px) rotate(-45deg);
   }
-  
+
   .hero__stats {
     flex-direction: column;
     align-items: center;
   }
-  
+
   .hero__stat {
     width: 200px;
   }
-  
+
   .footer__grid {
     grid-template-columns: 1fr;
     gap: var(--space-lg);
   }
-  
+
   .footer__brand {
     grid-column: 1;
     max-width: none;
   }
-  
+
   .footer__bottom {
     flex-direction: column;
     text-align: center;
@@ -1067,11 +1100,11 @@ ul, ol {
   .services__grid {
     grid-template-columns: 1fr;
   }
-  
+
   .why-us__grid {
     grid-template-columns: 1fr;
   }
-  
+
   .clients__list {
     grid-template-columns: repeat(2, 1fr);
   }

@@ -1,0 +1,161 @@
+import './style.css'
+
+// DOM Elements
+const navToggle = document.getElementById('nav-toggle');
+const navMenu = document.getElementById('nav-menu');
+const dropdowns = document.querySelectorAll('.dropdown');
+const modal = document.getElementById('modal');
+const modalTitle = document.getElementById('modal-title');
+const modalClose = document.getElementById('modal-close');
+const header = document.getElementById('header');
+
+// All links/buttons that should show "Under Development"
+const devLinks = document.querySelectorAll('[data-page]');
+
+// Mobile Navigation Toggle
+navToggle?.addEventListener('click', () => {
+  navToggle.classList.toggle('active');
+  navMenu.classList.toggle('active');
+  document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
+});
+
+// Mobile Dropdown Toggle
+dropdowns.forEach(dropdown => {
+  const toggle = dropdown.querySelector('.dropdown__toggle');
+  
+  toggle?.addEventListener('click', (e) => {
+    // Only handle click for mobile
+    if (window.innerWidth <= 768) {
+      e.preventDefault();
+      dropdown.classList.toggle('active');
+    }
+  });
+});
+
+// Show "Under Development" Modal
+devLinks.forEach(link => {
+  link.addEventListener('click', (e) => {
+    e.preventDefault();
+    const pageName = link.getAttribute('data-page');
+    showModal(pageName);
+  });
+});
+
+// Show Modal Function
+function showModal(pageName) {
+  modalTitle.textContent = pageName || 'Under Development';
+  modal.classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+// Close Modal
+modalClose?.addEventListener('click', () => {
+  closeModal();
+});
+
+modal?.addEventListener('click', (e) => {
+  if (e.target === modal || e.target.classList.contains('modal__overlay')) {
+    closeModal();
+  }
+});
+
+// Escape key closes modal
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && modal?.classList.contains('active')) {
+    closeModal();
+  }
+});
+
+function closeModal() {
+  modal.classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+// Header scroll effect
+let lastScrollY = 0;
+
+window.addEventListener('scroll', () => {
+  const currentScrollY = window.scrollY;
+  
+  if (currentScrollY > 100) {
+    header.style.background = 'rgba(10, 10, 15, 0.95)';
+    header.style.boxShadow = '0 4px 30px rgba(0, 0, 0, 0.3)';
+  } else {
+    header.style.background = 'rgba(10, 10, 15, 0.8)';
+    header.style.boxShadow = 'none';
+  }
+  
+  lastScrollY = currentScrollY;
+});
+
+// Intersection Observer for scroll animations
+const observerOptions = {
+  threshold: 0.1,
+  rootMargin: '0px 0px -50px 0px'
+};
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('animate-in');
+      observer.unobserve(entry.target);
+    }
+  });
+}, observerOptions);
+
+// Observe elements for animation
+document.querySelectorAll('.service-card, .why-us__card, .client-item').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(30px)';
+  el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+  observer.observe(el);
+});
+
+// Add animate-in class styles dynamically
+const style = document.createElement('style');
+style.textContent = `
+  .animate-in {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+  }
+`;
+document.head.appendChild(style);
+
+// Close mobile menu when clicking a link (except dropdown toggles)
+document.querySelectorAll('.nav__menu a:not(.dropdown__toggle)').forEach(link => {
+  link.addEventListener('click', () => {
+    if (window.innerWidth <= 768) {
+      navToggle.classList.remove('active');
+      navMenu.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+  });
+});
+
+// Handle window resize
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 768) {
+    navMenu.classList.remove('active');
+    navToggle.classList.remove('active');
+    document.body.style.overflow = '';
+    dropdowns.forEach(d => d.classList.remove('active'));
+  }
+});
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    const href = this.getAttribute('href');
+    if (href === '#') return;
+    
+    const target = document.querySelector(href);
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({
+        behavior: 'smooth'
+      });
+    }
+  });
+});
+
+console.log('EIM Solutions website loaded successfully! 🚀');

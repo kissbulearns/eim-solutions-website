@@ -1266,11 +1266,19 @@ ol {
   padding: var(--space-sm) var(--space-md);
   border-top: 1px solid var(--glass-border);
   background: rgba(0, 0, 0, 0.2);
+  align-items: flex-end;
+}
+
+.chatbot__inputs {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
 }
 
 .chatbot__input {
-  flex: 1;
-  padding: var(--space-sm) var(--space-md);
+  width: 100%;
+  padding: 0.5rem var(--space-sm);
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid var(--glass-border);
   border-radius: var(--radius-md);
@@ -1278,6 +1286,10 @@ ol {
   font-size: var(--font-size-sm);
   font-family: inherit;
   transition: all var(--transition-fast);
+}
+
+.chatbot__input--email {
+  font-size: var(--font-size-xs);
 }
 
 .chatbot__input::placeholder {
@@ -1288,6 +1300,14 @@ ol {
   outline: none;
   border-color: var(--color-accent-primary);
   background: rgba(0, 212, 255, 0.05);
+}
+
+.chatbot__input:invalid:not(:placeholder-shown) {
+  border-color: #ef4444;
+}
+
+.chatbot__input:valid:not(:placeholder-shown) {
+  border-color: #22c55e;
 }
 
 .chatbot__send {

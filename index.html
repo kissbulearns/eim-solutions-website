@@ -550,8 +550,12 @@
       </div>
 
       <form class="chatbot__form" id="chatbot-form">
-        <input type="text" class="chatbot__input" id="chatbot-input" placeholder="Type your message..."
-          autocomplete="off" required />
+        <div class="chatbot__inputs">
+          <input type="email" class="chatbot__input chatbot__input--email" id="chatbot-email"
+            placeholder="Your email (required)" autocomplete="email" required />
+          <input type="text" class="chatbot__input" id="chatbot-input" placeholder="Type your message..."
+            autocomplete="off" required />
+        </div>
         <button type="submit" class="chatbot__send" aria-label="Send message">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <line x1="22" y1="2" x2="11" y2="13"></line>

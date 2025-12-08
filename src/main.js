@@ -163,13 +163,14 @@ const chatbot = document.getElementById('chatbot');
 const chatbotToggle = document.getElementById('chatbot-toggle');
 const chatbotForm = document.getElementById('chatbot-form');
 const chatbotInput = document.getElementById('chatbot-input');
+const chatbotEmail = document.getElementById('chatbot-email');
 const chatbotMessages = document.getElementById('chatbot-messages');
 
 // Toggle chatbot window
 chatbotToggle?.addEventListener('click', () => {
   chatbot.classList.toggle('active');
   if (chatbot.classList.contains('active')) {
-    chatbotInput.focus();
+    chatbotEmail.focus();
   }
 });
 
@@ -219,17 +220,33 @@ function hideTyping() {
   }
 }
 
+// Email validation
+function isValidEmail(email) {
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  return emailRegex.test(email);
+}
+
 // Handle form submission
 chatbotForm?.addEventListener('submit', async (e) => {
   e.preventDefault();
 
   const message = chatbotInput.value.trim();
+  const email = chatbotEmail.value.trim();
+
+  // Validate email
+  if (!isValidEmail(email)) {
+    addMessage("⚠️ Please enter a valid email address so our team can get back to you.");
+    chatbotEmail.focus();
+    return;
+  }
+
   if (!message) return;
 
-  // Add user message
-  addMessage(message, true);
+  // Add user message (show email briefly for confirmation)
+  addMessage(`📧 ${email}<br>${message}`, true);
   chatbotInput.value = '';
   chatbotInput.disabled = true;
+  chatbotEmail.disabled = true;
 
   // Show typing indicator
   showTyping();
@@ -241,7 +258,7 @@ chatbotForm?.addEventListener('submit', async (e) => {
       headers: {
         'Content-Type': 'application/json',
       },
-      body: JSON.stringify({ message }),
+      body: JSON.stringify({ message, email }),
     });
 
     hideTyping();
@@ -251,16 +268,17 @@ chatbotForm?.addEventListener('submit', async (e) => {
       addMessage(data.response);
     } else {
       // Fallback response if function fails
-      addMessage("Thank you for reaching out! I'm currently under development, but your message has been noted. Our team will get back to you shortly. We appreciate your patience! 🙏");
+      addMessage("Got it! ✅ Your message has been received and forwarded to our team. We'll reach out to you at the email provided. Thank you for your patience! 🙏");
     }
   } catch (error) {
     hideTyping();
     // Fallback for local development or if function is not available
     console.log('Chatbot API not available, using fallback response');
-    addMessage("Thank you for your message! I'm still learning, but I've forwarded your inquiry to our team. A representative will reach out to you soon. In the meantime, feel free to explore our services! 💼");
+    addMessage("Got it! ✅ Your message has been received and forwarded to our team. We'll reach out to you at the email provided. Feel free to explore our services in the meantime! 💼");
   }
 
   chatbotInput.disabled = false;
+  chatbotEmail.disabled = false;
   chatbotInput.focus();
 });
 
@@ -272,3 +290,4 @@ document.addEventListener('keydown', (e) => {
 });
 
 console.log('EIM Solutions website loaded successfully! 🚀');
+

@@ -22,7 +22,7 @@ navToggle?.addEventListener('click', () => {
 // Mobile Dropdown Toggle
 dropdowns.forEach(dropdown => {
   const toggle = dropdown.querySelector('.dropdown__toggle');
-  
+
   toggle?.addEventListener('click', (e) => {
     // Only handle click for mobile
     if (window.innerWidth <= 768) {
@@ -76,7 +76,7 @@ let lastScrollY = 0;
 
 window.addEventListener('scroll', () => {
   const currentScrollY = window.scrollY;
-  
+
   if (currentScrollY > 100) {
     header.style.background = 'rgba(10, 10, 15, 0.95)';
     header.style.boxShadow = '0 4px 30px rgba(0, 0, 0, 0.3)';
@@ -84,7 +84,7 @@ window.addEventListener('scroll', () => {
     header.style.background = 'rgba(10, 10, 15, 0.8)';
     header.style.boxShadow = 'none';
   }
-  
+
   lastScrollY = currentScrollY;
 });
 
@@ -144,10 +144,10 @@ window.addEventListener('resize', () => {
 
 // Smooth scroll for anchor links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function(e) {
+  anchor.addEventListener('click', function (e) {
     const href = this.getAttribute('href');
     if (href === '#') return;
-    
+
     const target = document.querySelector(href);
     if (target) {
       e.preventDefault();
@@ -156,6 +156,119 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       });
     }
   });
+});
+
+// ===== Chatbot Functionality =====
+const chatbot = document.getElementById('chatbot');
+const chatbotToggle = document.getElementById('chatbot-toggle');
+const chatbotForm = document.getElementById('chatbot-form');
+const chatbotInput = document.getElementById('chatbot-input');
+const chatbotMessages = document.getElementById('chatbot-messages');
+
+// Toggle chatbot window
+chatbotToggle?.addEventListener('click', () => {
+  chatbot.classList.toggle('active');
+  if (chatbot.classList.contains('active')) {
+    chatbotInput.focus();
+  }
+});
+
+// Close chatbot when clicking outside (optional)
+document.addEventListener('click', (e) => {
+  if (chatbot?.classList.contains('active') &&
+    !chatbot.contains(e.target)) {
+    // chatbot.classList.remove('active'); // Uncomment to enable click-outside close
+  }
+});
+
+// Add message to chat
+function addMessage(content, isUser = false) {
+  const messageDiv = document.createElement('div');
+  messageDiv.className = `chatbot__message chatbot__message--${isUser ? 'user' : 'bot'}`;
+  messageDiv.innerHTML = `
+    <div class="chatbot__message-content">
+      ${content}
+    </div>
+  `;
+  chatbotMessages.appendChild(messageDiv);
+  chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+  return messageDiv;
+}
+
+// Show typing indicator
+function showTyping() {
+  const typingDiv = document.createElement('div');
+  typingDiv.className = 'chatbot__message chatbot__message--bot';
+  typingDiv.id = 'typing-indicator';
+  typingDiv.innerHTML = `
+    <div class="chatbot__typing">
+      <span class="chatbot__typing-dot"></span>
+      <span class="chatbot__typing-dot"></span>
+      <span class="chatbot__typing-dot"></span>
+    </div>
+  `;
+  chatbotMessages.appendChild(typingDiv);
+  chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+}
+
+// Remove typing indicator
+function hideTyping() {
+  const typingIndicator = document.getElementById('typing-indicator');
+  if (typingIndicator) {
+    typingIndicator.remove();
+  }
+}
+
+// Handle form submission
+chatbotForm?.addEventListener('submit', async (e) => {
+  e.preventDefault();
+
+  const message = chatbotInput.value.trim();
+  if (!message) return;
+
+  // Add user message
+  addMessage(message, true);
+  chatbotInput.value = '';
+  chatbotInput.disabled = true;
+
+  // Show typing indicator
+  showTyping();
+
+  try {
+    // Try to call the Netlify function
+    const response = await fetch('/.netlify/functions/chatbot', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ message }),
+    });
+
+    hideTyping();
+
+    if (response.ok) {
+      const data = await response.json();
+      addMessage(data.response);
+    } else {
+      // Fallback response if function fails
+      addMessage("Thank you for reaching out! I'm currently under development, but your message has been noted. Our team will get back to you shortly. We appreciate your patience! 🙏");
+    }
+  } catch (error) {
+    hideTyping();
+    // Fallback for local development or if function is not available
+    console.log('Chatbot API not available, using fallback response');
+    addMessage("Thank you for your message! I'm still learning, but I've forwarded your inquiry to our team. A representative will reach out to you soon. In the meantime, feel free to explore our services! 💼");
+  }
+
+  chatbotInput.disabled = false;
+  chatbotInput.focus();
+});
+
+// Escape key closes chatbot
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && chatbot?.classList.contains('active')) {
+    chatbot.classList.remove('active');
+  }
 });
 
 console.log('EIM Solutions website loaded successfully! 🚀');

@@ -2,7 +2,14 @@
   command = "npm run build"
   publish = "dist"
 
+[functions]
+  directory = "netlify/functions"
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
+
+# Environment Variables (set in Netlify Dashboard > Site Settings > Environment Variables):
+# - GEMINI_API_KEY: Your Google Gemini API key
+# - CONTACT_EMAIL: Email address to receive chatbot messages

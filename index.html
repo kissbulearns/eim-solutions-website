@@ -1,475 +1,566 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/assets/logo.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="EIM Solutions - Your Digital Transformation with Expert SAP Guidance. 20+ years of SAP expertise driving AI-centric innovation." />
-    <title>EIM Solutions – Your Digital Transformation with Expert SAP Guidance</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  </head>
-  <body>
-    <!-- Navigation -->
-    <header class="header" id="header">
-      <nav class="nav container">
-        <a href="#" class="nav__logo">
-          <img src="/assets/logo.png" alt="EIM Solutions" class="nav__logo-img" />
-        </a>
-        
-        <div class="nav__menu" id="nav-menu">
-          <ul class="nav__list">
-            <!-- Services Dropdown -->
-            <li class="nav__item dropdown">
-              <a href="#" class="nav__link dropdown__toggle">
-                Services
-                <svg class="dropdown__arrow" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                  <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </a>
-              <div class="dropdown__menu glass-card">
-                <a href="#" class="dropdown__item" data-page="SAP Assessment & Roadmap">SAP Assessment & Roadmap</a>
-                <a href="#" class="dropdown__item" data-page="SAP Migration & Upgrade Services">SAP Migration & Upgrade Services</a>
-                <a href="#" class="dropdown__item" data-page="SAP Managed Services (AMS)">SAP Managed Services (AMS)</a>
-                <a href="#" class="dropdown__item" data-page="SAP Implementation Services">SAP Implementation Services</a>
-                <a href="#" class="dropdown__item" data-page="SAP Custom Development & Enhancements">SAP Custom Development & Enhancements</a>
-                <a href="#" class="dropdown__item" data-page="SAP BTP-Based Extensions">SAP BTP-Based Extensions</a>
-                <a href="#" class="dropdown__item" data-page="Managing Your SAP Projects with Cloud ALM">Managing Your SAP Projects with Cloud ALM</a>
-                <a href="#" class="dropdown__item" data-page="SAP Analytics">SAP Analytics</a>
-                <a href="#" class="dropdown__item" data-page="SAP Training & Change Management">SAP Training & Change Management</a>
-                <a href="#" class="dropdown__item" data-page="SAP Value-Added & Niche Offerings">SAP Value-Added & Niche Offerings</a>
-                <a href="#" class="dropdown__item" data-page="E invoicing in SAP">E invoicing in SAP</a>
-              </div>
-            </li>
-            
-            <!-- Industries -->
-            <li class="nav__item">
-              <a href="#" class="nav__link" data-page="Industries">Industries</a>
-            </li>
-            
-            <!-- Resources Dropdown -->
-            <li class="nav__item dropdown">
-              <a href="#" class="nav__link dropdown__toggle">
-                Resources
-                <svg class="dropdown__arrow" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                  <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </a>
-              <div class="dropdown__menu glass-card">
-                <a href="#" class="dropdown__item" data-page="Blog">Blog</a>
-                <a href="#" class="dropdown__item" data-page="Testimonials">Testimonials</a>
-                <a href="#" class="dropdown__item" data-page="Case Studies">Case Studies</a>
-                <a href="#" class="dropdown__item" data-page="Clients and Partners">Clients and Partners</a>
-              </div>
-            </li>
-            
-            <!-- Company Dropdown -->
-            <li class="nav__item dropdown">
-              <a href="#" class="nav__link dropdown__toggle">
-                Company
-                <svg class="dropdown__arrow" width="12" height="12" viewBox="0 0 12 12" fill="none">
-                  <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </a>
-              <div class="dropdown__menu glass-card">
-                <a href="#" class="dropdown__item" data-page="Leadership">Leadership</a>
-                <a href="#" class="dropdown__item" data-page="Our Value System">Our Value System</a>
-                <a href="#" class="dropdown__item" data-page="Corporate Social Responsibility">Corporate Social Responsibility</a>
-                <a href="#" class="dropdown__item" data-page="Career">Career</a>
-                <a href="#" class="dropdown__item" data-page="Awards">Awards</a>
-                <a href="#" class="dropdown__item" data-page="Contact Us">Contact Us</a>
-              </div>
-            </li>
-          </ul>
-          
-          <a href="#" class="btn btn--primary nav__cta" data-page="Get Started">Get Started</a>
-        </div>
-        
-        <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation">
-          <span class="nav__toggle-bar"></span>
-          <span class="nav__toggle-bar"></span>
-          <span class="nav__toggle-bar"></span>
-        </button>
-      </nav>
-    </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero__bg">
-        <div class="hero__gradient"></div>
-        <div class="hero__grid"></div>
-        <div class="hero__orb hero__orb--1"></div>
-        <div class="hero__orb hero__orb--2"></div>
-        <div class="hero__orb hero__orb--3"></div>
-      </div>
-      
-      <div class="container hero__content">
-        <div class="hero__badge glass-card">
-          <span class="hero__badge-dot"></span>
-          SAP Certified Partner
-        </div>
-        
-        <h1 class="hero__title">
-          Your <span class="gradient-text">Digital Transformation</span> with Expert SAP Guidance
-        </h1>
-        
-        <p class="hero__subtitle">
-          Transform Your SAP & Procurement Processes with Free Expert Assessments. 
-          Accelerate SAP adoption, streamline procurement, and enable digital transformation with expert guidance.
-        </p>
-        
-        <div class="hero__cta">
-          <a href="#" class="btn btn--primary btn--glow" data-page="Free Assessment">
-            Start Free Assessment
-            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-              <path d="M4.166 10H15.833M15.833 10L10.833 5M15.833 10L10.833 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
-          <a href="#services" class="btn btn--secondary">
-            Explore Services
-          </a>
-        </div>
-        
-        <div class="hero__stats">
-          <div class="hero__stat glass-card">
-            <span class="hero__stat-value">20+</span>
-            <span class="hero__stat-label">Years Experience</span>
-          </div>
-          <div class="hero__stat glass-card">
-            <span class="hero__stat-value">500+</span>
-            <span class="hero__stat-label">Projects Delivered</span>
-          </div>
-          <div class="hero__stat glass-card">
-            <span class="hero__stat-value">50+</span>
-            <span class="hero__stat-label">Global Clients</span>
-          </div>
-        </div>
-      </div>
-    </section>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="/assets/logo.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="EIM Solutions - Your Digital Transformation with Expert SAP Guidance. 20+ years of SAP expertise driving AI-centric innovation." />
+  <title>EIM Solutions – Your Digital Transformation with Expert SAP Guidance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+</head>
 
-    <!-- Services Section -->
-    <section class="services" id="services">
-      <div class="container">
-        <div class="section__header">
-          <span class="section__tag">Our Complementary Services</span>
-          <h2 class="section__title">Experience our expertise assessment program <span class="gradient-text">at no cost</span></h2>
-          <p class="section__subtitle">Discover opportunities to optimize your SAP landscape with our free assessment services</p>
-        </div>
-        
-        <div class="services__grid">
-          <div class="service-card glass-card" data-page="Procurement Cycle Time Analysis">
-            <div class="service-card__icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <circle cx="12" cy="12" r="10"></circle>
-                <polyline points="12,6 12,12 16,14"></polyline>
-              </svg>
-            </div>
-            <h3 class="service-card__title">Procurement Cycle Time Analysis</h3>
-            <p class="service-card__description">Analyze and optimize your procurement processes for maximum efficiency</p>
-            <a href="#" class="service-card__link" data-page="Procurement Cycle Time Analysis">
-              Learn more
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <path d="M3.33 8H12.67M12.67 8L8.67 4M12.67 8L8.67 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-          </div>
-          
-          <div class="service-card glass-card" data-page="SAP End-user Support Assessment">
-            <div class="service-card__icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                <circle cx="9" cy="7" r="4"></circle>
-                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-              </svg>
-            </div>
-            <h3 class="service-card__title">SAP End-user Support Assessment</h3>
-            <p class="service-card__description">Evaluate your current support model and identify improvement areas</p>
-            <a href="#" class="service-card__link" data-page="SAP End-user Support Assessment">
-              Learn more
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <path d="M3.33 8H12.67M12.67 8L8.67 4M12.67 8L8.67 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-          </div>
-          
-          <div class="service-card glass-card" data-page="Cloud Enablement Study for SAP On-premise">
-            <div class="service-card__icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
-              </svg>
-            </div>
-            <h3 class="service-card__title">Cloud Enablement Study</h3>
-            <p class="service-card__description">Strategic roadmap for migrating your on-premise SAP to the cloud</p>
-            <a href="#" class="service-card__link" data-page="Cloud Enablement Study for SAP On-premise">
-              Learn more
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <path d="M3.33 8H12.67M12.67 8L8.67 4M12.67 8L8.67 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-          </div>
-          
-          <div class="service-card glass-card" data-page="S/4HANA Migration Readiness">
-            <div class="service-card__icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
-              </svg>
-            </div>
-            <h3 class="service-card__title">S/4HANA Migration Readiness</h3>
-            <p class="service-card__description">Comprehensive assessment to prepare for your S/4HANA journey</p>
-            <a href="#" class="service-card__link" data-page="S/4HANA Migration Readiness">
-              Learn more
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <path d="M3.33 8H12.67M12.67 8L8.67 4M12.67 8L8.67 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-          </div>
-          
-          <div class="service-card glass-card" data-page="AI-Powered SAP Analytics Readiness">
-            <div class="service-card__icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
-                <path d="M2 17l10 5 10-5"></path>
-                <path d="M2 12l10 5 10-5"></path>
-              </svg>
-            </div>
-            <h3 class="service-card__title">AI-Powered SAP Analytics</h3>
-            <p class="service-card__description">Unlock the power of AI-driven insights in your SAP analytics</p>
-            <a href="#" class="service-card__link" data-page="AI-Powered SAP Analytics Readiness">
-              Learn more
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <path d="M3.33 8H12.67M12.67 8L8.67 4M12.67 8L8.67 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-          </div>
-          
-          <div class="service-card glass-card" data-page="Security Audit for Cloud Application Integration">
-            <div class="service-card__icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-              </svg>
-            </div>
-            <h3 class="service-card__title">Security Audit</h3>
-            <p class="service-card__description">Comprehensive security review for cloud application integration</p>
-            <a href="#" class="service-card__link" data-page="Security Audit for Cloud Application Integration">
-              Learn more
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <path d="M3.33 8H12.67M12.67 8L8.67 4M12.67 8L8.67 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
+<body>
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">
+        <img src="/assets/logo.png" alt="EIM Solutions" class="nav__logo-img" />
+      </a>
 
-    <!-- Why Choose Us Section -->
-    <section class="why-us">
-      <div class="container">
-        <div class="section__header">
-          <span class="section__tag">Why Choose EIM Solutions</span>
-          <h2 class="section__title">Your <span class="gradient-text">Trusted SAP Partner</span></h2>
-          <p class="section__subtitle">With 20+ years of SAP expertise, we drive AI-centric innovation, delivering IP-driven automation and governance</p>
-        </div>
-        
-        <div class="why-us__grid">
-          <div class="why-us__card glass-card">
-            <div class="why-us__icon">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                <polyline points="22 4 12 14.01 9 11.01"></polyline>
-              </svg>
-            </div>
-            <h3 class="why-us__title">Commitment to Delivery</h3>
-            <p class="why-us__description">We deliver SAP solutions with precision, leveraging proven methodologies and agile processes to ensure timely, in-scope, and within-budget results.</p>
-            <ul class="why-us__list">
-              <li>On-time delivery guarantee</li>
-              <li>Agile project management</li>
-              <li>Transparent communication</li>
-            </ul>
-          </div>
-          
-          <div class="why-us__card glass-card why-us__card--featured">
-            <div class="why-us__badge">Most Popular</div>
-            <div class="why-us__icon">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <circle cx="12" cy="12" r="10"></circle>
-                <path d="M12 16v-4"></path>
-                <path d="M12 8h.01"></path>
-              </svg>
-            </div>
-            <h3 class="why-us__title">End-to-End Support</h3>
-            <p class="why-us__description">From initial consultation to post-implementation support, we provide comprehensive services throughout your SAP journey.</p>
-            <ul class="why-us__list">
-              <li>24/7 technical support</li>
-              <li>Dedicated account managers</li>
-              <li>Continuous optimization</li>
-            </ul>
-          </div>
-          
-          <div class="why-us__card glass-card">
-            <div class="why-us__icon">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-              </svg>
-            </div>
-            <h3 class="why-us__title">Industry Best Practices</h3>
-            <p class="why-us__description">Leverage our expertise built on industry standards and best practices to maximize your SAP investment returns.</p>
-            <ul class="why-us__list">
-              <li>Certified SAP professionals</li>
-              <li>Proven frameworks</li>
-              <li>Knowledge base access</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Clients Section -->
-    <section class="clients">
-      <div class="container">
-        <div class="section__header">
-          <span class="section__tag">Trusted Worldwide</span>
-          <h2 class="section__title">Our <span class="gradient-text">Global Clients</span></h2>
-          <p class="section__subtitle">We've helped organizations across industries transform their SAP landscapes</p>
-        </div>
-        
-        <div class="clients__showcase glass-card">
-          <div class="clients__list">
-            <div class="client-item">
-              <span class="client-item__name">Olam International</span>
-            </div>
-            <div class="client-item">
-              <span class="client-item__name">N Schlumberger</span>
-            </div>
-            <div class="client-item">
-              <span class="client-item__name">Jaidah Group</span>
-            </div>
-            <div class="client-item">
-              <span class="client-item__name">KPC</span>
-            </div>
-            <div class="client-item">
-              <span class="client-item__name">Albatha</span>
-            </div>
-            <div class="client-item">
-              <span class="client-item__name">Comer Industries</span>
-            </div>
-          </div>
-          
-          <div class="clients__cta">
-            <a href="#" class="btn btn--secondary" data-page="Case Studies">View All Case Studies</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="cta">
-      <div class="cta__bg">
-        <div class="cta__orb cta__orb--1"></div>
-        <div class="cta__orb cta__orb--2"></div>
-      </div>
-      <div class="container">
-        <div class="cta__content glass-card">
-          <h2 class="cta__title">Ready to Transform Your SAP Journey?</h2>
-          <p class="cta__subtitle">Get a free assessment and discover how we can accelerate your digital transformation</p>
-          <div class="cta__buttons">
-            <a href="#" class="btn btn--primary btn--glow btn--lg" data-page="Contact Us">
-              Schedule a Consultation
-              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                <path d="M4.166 10H15.833M15.833 10L10.833 5M15.833 10L10.833 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <!-- Services Dropdown -->
+          <li class="nav__item dropdown">
+            <a href="#" class="nav__link dropdown__toggle">
+              Services
+              <svg class="dropdown__arrow" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
               </svg>
             </a>
-            <a href="#" class="btn btn--ghost" data-page="Contact Us">
-              Contact Sales
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="container">
-        <div class="footer__grid">
-          <div class="footer__brand">
-            <a href="#" class="footer__logo">
-              <img src="/assets/logo.png" alt="EIM Solutions" />
-            </a>
-            <p class="footer__tagline">Your Digital Transformation with Expert SAP Guidance</p>
-            <div class="footer__social">
-              <a href="#" class="footer__social-link" aria-label="LinkedIn">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                  <rect x="2" y="9" width="4" height="12"></rect>
-                  <circle cx="4" cy="4" r="2"></circle>
-                </svg>
-              </a>
-              <a href="#" class="footer__social-link" aria-label="Twitter">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
-                </svg>
-              </a>
+            <div class="dropdown__menu glass-card">
+              <a href="#" class="dropdown__item" data-page="SAP Assessment & Roadmap">SAP Assessment & Roadmap</a>
+              <a href="#" class="dropdown__item" data-page="SAP Migration & Upgrade Services">SAP Migration & Upgrade
+                Services</a>
+              <a href="#" class="dropdown__item" data-page="SAP Managed Services (AMS)">SAP Managed Services (AMS)</a>
+              <a href="#" class="dropdown__item" data-page="SAP Implementation Services">SAP Implementation Services</a>
+              <a href="#" class="dropdown__item" data-page="SAP Custom Development & Enhancements">SAP Custom
+                Development & Enhancements</a>
+              <a href="#" class="dropdown__item" data-page="SAP BTP-Based Extensions">SAP BTP-Based Extensions</a>
+              <a href="#" class="dropdown__item" data-page="Managing Your SAP Projects with Cloud ALM">Managing Your SAP
+                Projects with Cloud ALM</a>
+              <a href="#" class="dropdown__item" data-page="SAP Analytics">SAP Analytics</a>
+              <a href="#" class="dropdown__item" data-page="SAP Training & Change Management">SAP Training & Change
+                Management</a>
+              <a href="#" class="dropdown__item" data-page="SAP Value-Added & Niche Offerings">SAP Value-Added & Niche
+                Offerings</a>
+              <a href="#" class="dropdown__item" data-page="E invoicing in SAP">E invoicing in SAP</a>
             </div>
-          </div>
-          
-          <div class="footer__links">
-            <h4 class="footer__title">Services</h4>
-            <ul class="footer__list">
-              <li><a href="#" data-page="SAP Assessment & Roadmap">SAP Assessment & Roadmap</a></li>
-              <li><a href="#" data-page="SAP Migration Services">SAP Migration Services</a></li>
-              <li><a href="#" data-page="SAP Managed Services">SAP Managed Services</a></li>
-              <li><a href="#" data-page="SAP Implementation">SAP Implementation</a></li>
-            </ul>
-          </div>
-          
-          <div class="footer__links">
-            <h4 class="footer__title">Company</h4>
-            <ul class="footer__list">
-              <li><a href="#" data-page="Leadership">Leadership</a></li>
-              <li><a href="#" data-page="Our Values">Our Values</a></li>
-              <li><a href="#" data-page="Careers">Careers</a></li>
-              <li><a href="#" data-page="Contact Us">Contact Us</a></li>
-            </ul>
-          </div>
-          
-          <div class="footer__links">
-            <h4 class="footer__title">Resources</h4>
-            <ul class="footer__list">
-              <li><a href="#" data-page="Blog">Blog</a></li>
-              <li><a href="#" data-page="Case Studies">Case Studies</a></li>
-              <li><a href="#" data-page="Testimonials">Testimonials</a></li>
-              <li><a href="#" data-page="Partners">Partners</a></li>
-            </ul>
-          </div>
-        </div>
-        
-        <div class="footer__bottom">
-          <p class="footer__copyright">&copy; 2024 EIM Solutions. All rights reserved.</p>
-          <div class="footer__legal">
-            <a href="#" data-page="Privacy Policy">Privacy Policy</a>
-            <a href="#" data-page="Terms of Service">Terms of Service</a>
-          </div>
-        </div>
-      </div>
-    </footer>
+          </li>
 
-    <!-- Under Development Modal -->
-    <div class="modal" id="modal">
-      <div class="modal__overlay"></div>
-      <div class="modal__content glass-card">
-        <div class="modal__icon">
-          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
-          </svg>
-        </div>
-        <h3 class="modal__title" id="modal-title">Under Development</h3>
-        <p class="modal__message">This page is currently under development. Please check back soon!</p>
-        <button class="btn btn--primary modal__close" id="modal-close">Got it</button>
+          <!-- Industries -->
+          <li class="nav__item">
+            <a href="#" class="nav__link" data-page="Industries">Industries</a>
+          </li>
+
+          <!-- Resources Dropdown -->
+          <li class="nav__item dropdown">
+            <a href="#" class="nav__link dropdown__toggle">
+              Resources
+              <svg class="dropdown__arrow" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+            <div class="dropdown__menu glass-card">
+              <a href="#" class="dropdown__item" data-page="Blog">Blog</a>
+              <a href="#" class="dropdown__item" data-page="Testimonials">Testimonials</a>
+              <a href="#" class="dropdown__item" data-page="Case Studies">Case Studies</a>
+              <a href="#" class="dropdown__item" data-page="Clients and Partners">Clients and Partners</a>
+            </div>
+          </li>
+
+          <!-- Company Dropdown -->
+          <li class="nav__item dropdown">
+            <a href="#" class="nav__link dropdown__toggle">
+              Company
+              <svg class="dropdown__arrow" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+            <div class="dropdown__menu glass-card">
+              <a href="#" class="dropdown__item" data-page="Leadership">Leadership</a>
+              <a href="#" class="dropdown__item" data-page="Our Value System">Our Value System</a>
+              <a href="#" class="dropdown__item" data-page="Corporate Social Responsibility">Corporate Social
+                Responsibility</a>
+              <a href="#" class="dropdown__item" data-page="Career">Career</a>
+              <a href="#" class="dropdown__item" data-page="Awards">Awards</a>
+              <a href="#" class="dropdown__item" data-page="Contact Us">Contact Us</a>
+            </div>
+          </li>
+        </ul>
+
+        <a href="#" class="btn btn--primary nav__cta" data-page="Get Started">Get Started</a>
       </div>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero__bg">
+      <div class="hero__gradient"></div>
+      <div class="hero__grid"></div>
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__orb hero__orb--3"></div>
     </div>
 
-    <script type="module" src="/src/main.js"></script>
-  </body>
+    <div class="container hero__content">
+      <div class="hero__badge glass-card">
+        <span class="hero__badge-dot"></span>
+        SAP Certified Partner
+      </div>
+
+      <h1 class="hero__title">
+        Your <span class="gradient-text">Digital Transformation</span> with Expert SAP Guidance
+      </h1>
+
+      <p class="hero__subtitle">
+        Transform Your SAP & Procurement Processes with Free Expert Assessments.
+        Accelerate SAP adoption, streamline procurement, and enable digital transformation with expert guidance.
+      </p>
+
+      <div class="hero__cta">
+        <a href="#" class="btn btn--primary btn--glow" data-page="Free Assessment">
+          Start Free Assessment
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M4.166 10H15.833M15.833 10L10.833 5M15.833 10L10.833 15" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href="#services" class="btn btn--secondary">
+          Explore Services
+        </a>
+      </div>
+
+      <div class="hero__stats">
+        <div class="hero__stat glass-card">
+          <span class="hero__stat-value">20+</span>
+          <span class="hero__stat-label">Years Experience</span>
+        </div>
+        <div class="hero__stat glass-card">
+          <span class="hero__stat-value">500+</span>
+          <span class="hero__stat-label">Projects Delivered</span>
+        </div>
+        <div class="hero__stat glass-card">
+          <span class="hero__stat-value">50+</span>
+          <span class="hero__stat-label">Global Clients</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Our Complementary Services</span>
+        <h2 class="section__title">Experience our expertise assessment program <span class="gradient-text">at no
+            cost</span></h2>
+        <p class="section__subtitle">Discover opportunities to optimize your SAP landscape with our free assessment
+          services</p>
+      </div>
+
+      <div class="services__grid">
+        <div class="service-card glass-card" data-page="Procurement Cycle Time Analysis">
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12,6 12,12 16,14"></polyline>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Procurement Cycle Time Analysis</h3>
+          <p class="service-card__description">Analyze and optimize your procurement processes for maximum efficiency
+          </p>
+          <a href="#" class="service-card__link" data-page="Procurement Cycle Time Analysis">
+            Learn more
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M3.33 8H12.67M12.67 8L8.67 4M12.67 8L8.67 12" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="service-card glass-card" data-page="SAP End-user Support Assessment">
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <h3 class="service-card__title">SAP End-user Support Assessment</h3>
+          <p class="service-card__description">Evaluate your current support model and identify improvement areas</p>
+          <a href="#" class="service-card__link" data-page="SAP End-user Support Assessment">
+            Learn more
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M3.33 8H12.67M12.67 8L8.67 4M12.67 8L8.67 12" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="service-card glass-card" data-page="Cloud Enablement Study for SAP On-premise">
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Cloud Enablement Study</h3>
+          <p class="service-card__description">Strategic roadmap for migrating your on-premise SAP to the cloud</p>
+          <a href="#" class="service-card__link" data-page="Cloud Enablement Study for SAP On-premise">
+            Learn more
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M3.33 8H12.67M12.67 8L8.67 4M12.67 8L8.67 12" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="service-card glass-card" data-page="S/4HANA Migration Readiness">
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <h3 class="service-card__title">S/4HANA Migration Readiness</h3>
+          <p class="service-card__description">Comprehensive assessment to prepare for your S/4HANA journey</p>
+          <a href="#" class="service-card__link" data-page="S/4HANA Migration Readiness">
+            Learn more
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M3.33 8H12.67M12.67 8L8.67 4M12.67 8L8.67 12" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="service-card glass-card" data-page="AI-Powered SAP Analytics Readiness">
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+              <path d="M2 17l10 5 10-5"></path>
+              <path d="M2 12l10 5 10-5"></path>
+            </svg>
+          </div>
+          <h3 class="service-card__title">AI-Powered SAP Analytics</h3>
+          <p class="service-card__description">Unlock the power of AI-driven insights in your SAP analytics</p>
+          <a href="#" class="service-card__link" data-page="AI-Powered SAP Analytics Readiness">
+            Learn more
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M3.33 8H12.67M12.67 8L8.67 4M12.67 8L8.67 12" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="service-card glass-card" data-page="Security Audit for Cloud Application Integration">
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Security Audit</h3>
+          <p class="service-card__description">Comprehensive security review for cloud application integration</p>
+          <a href="#" class="service-card__link" data-page="Security Audit for Cloud Application Integration">
+            Learn more
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M3.33 8H12.67M12.67 8L8.67 4M12.67 8L8.67 12" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="why-us">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Why Choose EIM Solutions</span>
+        <h2 class="section__title">Your <span class="gradient-text">Trusted SAP Partner</span></h2>
+        <p class="section__subtitle">With 20+ years of SAP expertise, we drive AI-centric innovation, delivering
+          IP-driven automation and governance</p>
+      </div>
+
+      <div class="why-us__grid">
+        <div class="why-us__card glass-card">
+          <div class="why-us__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+          </div>
+          <h3 class="why-us__title">Commitment to Delivery</h3>
+          <p class="why-us__description">We deliver SAP solutions with precision, leveraging proven methodologies and
+            agile processes to ensure timely, in-scope, and within-budget results.</p>
+          <ul class="why-us__list">
+            <li>On-time delivery guarantee</li>
+            <li>Agile project management</li>
+            <li>Transparent communication</li>
+          </ul>
+        </div>
+
+        <div class="why-us__card glass-card why-us__card--featured">
+          <div class="why-us__badge">Most Popular</div>
+          <div class="why-us__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M12 16v-4"></path>
+              <path d="M12 8h.01"></path>
+            </svg>
+          </div>
+          <h3 class="why-us__title">End-to-End Support</h3>
+          <p class="why-us__description">From initial consultation to post-implementation support, we provide
+            comprehensive services throughout your SAP journey.</p>
+          <ul class="why-us__list">
+            <li>24/7 technical support</li>
+            <li>Dedicated account managers</li>
+            <li>Continuous optimization</li>
+          </ul>
+        </div>
+
+        <div class="why-us__card glass-card">
+          <div class="why-us__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+              </polygon>
+            </svg>
+          </div>
+          <h3 class="why-us__title">Industry Best Practices</h3>
+          <p class="why-us__description">Leverage our expertise built on industry standards and best practices to
+            maximize your SAP investment returns.</p>
+          <ul class="why-us__list">
+            <li>Certified SAP professionals</li>
+            <li>Proven frameworks</li>
+            <li>Knowledge base access</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients Section -->
+  <section class="clients">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Trusted Worldwide</span>
+        <h2 class="section__title">Our <span class="gradient-text">Global Clients</span></h2>
+        <p class="section__subtitle">We've helped organizations across industries transform their SAP landscapes</p>
+      </div>
+
+      <div class="clients__showcase glass-card">
+        <div class="clients__list">
+          <div class="client-item">
+            <span class="client-item__name">Olam International</span>
+          </div>
+          <div class="client-item">
+            <span class="client-item__name">N Schlumberger</span>
+          </div>
+          <div class="client-item">
+            <span class="client-item__name">Jaidah Group</span>
+          </div>
+          <div class="client-item">
+            <span class="client-item__name">KPC</span>
+          </div>
+          <div class="client-item">
+            <span class="client-item__name">Albatha</span>
+          </div>
+          <div class="client-item">
+            <span class="client-item__name">Comer Industries</span>
+          </div>
+        </div>
+
+        <div class="clients__cta">
+          <a href="#" class="btn btn--secondary" data-page="Case Studies">View All Case Studies</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta">
+    <div class="cta__bg">
+      <div class="cta__orb cta__orb--1"></div>
+      <div class="cta__orb cta__orb--2"></div>
+    </div>
+    <div class="container">
+      <div class="cta__content glass-card">
+        <h2 class="cta__title">Ready to Transform Your SAP Journey?</h2>
+        <p class="cta__subtitle">Get a free assessment and discover how we can accelerate your digital transformation
+        </p>
+        <div class="cta__buttons">
+          <a href="#" class="btn btn--primary btn--glow btn--lg" data-page="Contact Us">
+            Schedule a Consultation
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M4.166 10H15.833M15.833 10L10.833 5M15.833 10L10.833 15" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#" class="btn btn--ghost" data-page="Contact Us">
+            Contact Sales
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo">
+            <img src="/assets/logo.png" alt="EIM Solutions" />
+          </a>
+          <p class="footer__tagline">Your Digital Transformation with Expert SAP Guidance</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                </path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__links">
+          <h4 class="footer__title">Services</h4>
+          <ul class="footer__list">
+            <li><a href="#" data-page="SAP Assessment & Roadmap">SAP Assessment & Roadmap</a></li>
+            <li><a href="#" data-page="SAP Migration Services">SAP Migration Services</a></li>
+            <li><a href="#" data-page="SAP Managed Services">SAP Managed Services</a></li>
+            <li><a href="#" data-page="SAP Implementation">SAP Implementation</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__links">
+          <h4 class="footer__title">Company</h4>
+          <ul class="footer__list">
+            <li><a href="#" data-page="Leadership">Leadership</a></li>
+            <li><a href="#" data-page="Our Values">Our Values</a></li>
+            <li><a href="#" data-page="Careers">Careers</a></li>
+            <li><a href="#" data-page="Contact Us">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__links">
+          <h4 class="footer__title">Resources</h4>
+          <ul class="footer__list">
+            <li><a href="#" data-page="Blog">Blog</a></li>
+            <li><a href="#" data-page="Case Studies">Case Studies</a></li>
+            <li><a href="#" data-page="Testimonials">Testimonials</a></li>
+            <li><a href="#" data-page="Partners">Partners</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2024 EIM Solutions. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#" data-page="Privacy Policy">Privacy Policy</a>
+          <a href="#" data-page="Terms of Service">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Under Development Modal -->
+  <div class="modal" id="modal">
+    <div class="modal__overlay"></div>
+    <div class="modal__content glass-card">
+      <div class="modal__icon">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path
+            d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+          </path>
+        </svg>
+      </div>
+      <h3 class="modal__title" id="modal-title">Under Development</h3>
+      <p class="modal__message">This page is currently under development. Please check back soon!</p>
+      <button class="btn btn--primary modal__close" id="modal-close">Got it</button>
+    </div>
+  </div>
+
+  <!-- Chatbot Widget -->
+  <div class="chatbot" id="chatbot">
+    <button class="chatbot__toggle" id="chatbot-toggle" aria-label="Open chat">
+      <svg class="chatbot__icon chatbot__icon--chat" width="24" height="24" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+      <svg class="chatbot__icon chatbot__icon--close" width="24" height="24" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+
+    <div class="chatbot__window glass-card" id="chatbot-window">
+      <div class="chatbot__header">
+        <div class="chatbot__header-info">
+          <div class="chatbot__avatar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2a10 10 0 0 1 10 10c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+              <path d="M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662"></path>
+            </svg>
+          </div>
+          <div>
+            <h4 class="chatbot__title">EIM Assistant</h4>
+            <span class="chatbot__status">
+              <span class="chatbot__status-dot"></span>
+              Online
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="chatbot__messages" id="chatbot-messages">
+        <div class="chatbot__message chatbot__message--bot">
+          <div class="chatbot__message-content">
+            👋 Hi there! I'm the EIM Solutions assistant. How can I help you today?
+          </div>
+        </div>
+      </div>
+
+      <form class="chatbot__form" id="chatbot-form">
+        <input type="text" class="chatbot__input" id="chatbot-input" placeholder="Type your message..."
+          autocomplete="off" required />
+        <button type="submit" class="chatbot__send" aria-label="Send message">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
 </html>
